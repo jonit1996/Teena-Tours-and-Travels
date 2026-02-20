@@ -12,7 +12,7 @@
 /* ── SITE CONFIG ────────────────────────────────────────────── */
 const SITE_CONFIG = {
   SLIDE_INTERVAL : 5000,          // Hero slider auto-advance (ms)
-  WA_NUMBER      : "919876543210", // WhatsApp number (no +, no spaces)
+  WA_NUMBER      : "919447449229", // WhatsApp number (no +, no spaces)
   PHONE          : "+91 98765 43210",
 };
 
@@ -225,7 +225,7 @@ function initBookingForm() {
     }
 
     const msg = encodeURIComponent(
-      `Hello Teena Tourist & Travels!\n\nBooking Request:\nFrom: ${from}\nTo: ${to}\nDate: ${date}\nVehicle: ${vtype || "Any"}\n\nPlease confirm availability.`
+      `Hello Teena Tours & Travels!\n\nBooking Request:\nFrom: ${from}\nTo: ${to}\nDate: ${date}\nVehicle: ${vtype || "Any"}\n\nPlease confirm availability.`
     );
     window.open(`https://wa.me/${SITE_CONFIG.WA_NUMBER}?text=${msg}`, "_blank");
   });
